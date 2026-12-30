@@ -46,8 +46,8 @@ springdoc:
     path: /swagger-ui.html
 
 application:
-  front-end-url: ${FRONTEND_URL:http://localhost:3000}
-  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000,http://localhost:3001,http://localhost:3002}
+  front-end-url: ${FRONTEND_URL:https://portfolio-hub-frontend.vercel.app}
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000,http://localhost:3001,http://localhost:3002,https://portfolio-hub-frontend.vercel.app}
   security:
     secret-key: ${JWT_SECRET_KEY:}
     access-token-minutes: ${JWT_ACCESS_TOKEN_MINUTES:1440}
